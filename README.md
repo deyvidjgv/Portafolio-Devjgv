@@ -29,6 +29,11 @@ Creo **páginas web, tiendas online y sistemas a medida** para negocios: tiendas
 - **Hosting & Despliegue:** Firebase Hosting, Netlify.
 - **Otros lenguajes:** Python (Lógica de programación y estructuras de datos).
 
+### Desarrollo con IA
+- **Claude Code:** construir, revisar y auditar código.
+- **Codex:** rediseños y tareas en paralelo.
+- **Gemini:** segunda opinión y validación de decisiones.
+
 ### Herramientas & Prácticas
 - **Control de Versiones:** Git, GitHub.
 - **Arquitectura:** PWAs (Service Workers, Manifests), Comunicación SSE en Tiempo Real, Exportación de reportes a Excel/PDF.
@@ -62,11 +67,8 @@ Aplicación Web Progresiva (PWA) de gestión financiera y cobro diario en campo.
 Los clientes hacen pedidos desde una página web y quedan registrados directamente en el sistema del negocio.
 - **Stack:** `JavaScript`, `Firebase`, `Netlify`.
 
-### 🏭 [Sistema ACME](https://acme-deyvid.netlify.app/) · 📈 [Renta Fija CO](https://rentafija.netlify.app/)
-Sistema de producción con Web Components propios, y simulador de inversión en renta fija para Colombia (CDT, TES y comparador).
-
-### 🌌 Portafolio Interactivo (dev_jgv)
-Este sitio: cuatro ambientes que cambian con el scroll sobre un motor de partículas escrito a mano en Canvas, sin frameworks.
+### 🏭 [Sistema ACME](https://acme-deyvid.netlify.app/)
+Sistema de producción para una planta ficticia: inventario, producción y reportes con Web Components propios.
 
 ---
 

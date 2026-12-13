@@ -63,7 +63,7 @@ const SKILLS = [
     ['React 18', 'CrediDev'],
     ['Tailwind CSS', 'CrediDev'],
     ['Web Components', 'Sistema ACME'],
-    ['Diseño web y UI', 'Este portafolio'],
+    ['Diseño web y UI', 'Krow’Limited, Nath Store'],
   ]},
   { group: 'Backend y cloud', items: [
     ['Firebase Realtime DB', 'Negris Food, Krow’Limited'],
@@ -71,6 +71,11 @@ const SKILLS = [
     ['Firebase Hosting', 'CúcutaCome, Nath Store'],
     ['PWA y Service Workers', 'Negris Food, CrediDev'],
     ['Netlify', 'Maxi Wou Wou, ACME'],
+  ]},
+  { group: 'Desarrollo con IA', items: [
+    ['Claude Code', 'Construir, revisar y auditar'],
+    ['Codex', 'Rediseños y tareas en paralelo'],
+    ['Gemini', 'Segunda opinión y validación'],
   ]},
   { group: 'Herramientas', items: [
     ['Git y GitHub', 'Control de versiones'],
