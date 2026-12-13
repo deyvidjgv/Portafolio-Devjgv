@@ -5,12 +5,11 @@ Drop real screenshots here as `.webp` (16:10, about 1280x800). Each card in `ind
 | File | Project |
 |---|---|
 | cucutacome.webp | CúcutaCome |
-| rodizio.webp | Rodizio Cúcuta |
-| 2x1pizza.webp | 2x1 Pizza Cúcuta |
+| krowlimited.webp | Krow'Limited |
+| nathstore.webp | Nath Store |
+| negrisfood.webp | Negris Food |
 | maxiwouwou.webp | Maxi Wou Wou |
-| domingos.webp | Domingos donde Marta |
 | credidev.webp | CrediDev |
 | acme.webp | Sistema ACME |
 | rentafija.webp | Renta Fija CO |
-| pokedex.webp | Pokédex |
 | portafolio.webp | This portfolio |

@@ -1,7 +1,7 @@
 // ===== Config =====
 // Set your WhatsApp number in international format without "+" or spaces
 // (e.g. "573001234567"). Leave empty to hide the WhatsApp contact row.
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '573203138714';
 
 // ===== Night background =====
 const bgHost = document.getElementById('bg-host');
@@ -58,7 +58,7 @@ document.querySelectorAll('main section[id]').forEach(s => navObserver.observe(s
 // ===== Skills, grouped by area (no fake percentages) =====
 const SKILLS = [
   { group: 'Frontend y diseño', items: [
-    ['JavaScript', 'Rodizio, 2x1 Pizza, ACME'],
+    ['JavaScript', 'Krow’Limited, Nath Store, Negris Food'],
     ['HTML5 y CSS3', 'Todos los proyectos'],
     ['React 18', 'CrediDev'],
     ['Tailwind CSS', 'CrediDev'],
@@ -66,16 +66,16 @@ const SKILLS = [
     ['Diseño web y UI', 'Este portafolio'],
   ]},
   { group: 'Backend y cloud', items: [
-    ['Firebase Realtime DB', 'Rodizio, 2x1 Pizza'],
+    ['Firebase Realtime DB', 'Negris Food, Krow’Limited'],
     ['Firestore', 'CrediDev'],
-    ['Firebase Hosting', 'Rodizio, CúcutaCome'],
-    ['PWA y Service Workers', 'Rodizio, CrediDev'],
+    ['Firebase Hosting', 'CúcutaCome, Nath Store'],
+    ['PWA y Service Workers', 'Negris Food, CrediDev'],
     ['Netlify', 'Maxi Wou Wou, ACME'],
   ]},
   { group: 'Herramientas', items: [
     ['Git y GitHub', 'Control de versiones'],
     ['Python', 'Lógica y estructuras de datos'],
-    ['Reportes Excel / PDF', '2x1 Pizza, CrediDev'],
+    ['Reportes Excel / PDF', 'Negris Food, CrediDev'],
   ]},
 ];
 
