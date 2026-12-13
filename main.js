@@ -116,7 +116,13 @@ document.querySelectorAll('.skill').forEach(row => {
 // ===== WhatsApp contact (shown only when configured) =====
 if (WHATSAPP_NUMBER) {
   const wa = document.getElementById('waLink');
-  wa.href = `https://wa.me/${WHATSAPP_NUMBER}`;
-  document.getElementById('waValue').textContent = '+' + WHATSAPP_NUMBER;
+  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}`;
+  wa.href = waUrl;
+  // Colombian mobile numbers read better grouped: +57 320 313 8714
+  document.getElementById('waValue').textContent =
+    '+' + WHATSAPP_NUMBER.replace(/^(57)(\d{3})(\d{3})(\d{4})$/, '$1 $2 $3 $4');
   wa.hidden = false;
+  const cta = document.getElementById('waCta');
+  cta.href = waUrl;
+  cta.textContent = 'Escribir por WhatsApp';
 }
