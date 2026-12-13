@@ -18,8 +18,8 @@
   --color-accent-700: #5d5294;
   --color-accent-900: #2b2741;
 
-  --font-body: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: 'Bricolage Grotesque', 'Instrument Sans', system-ui, sans-serif;
+  --font-body: 'Instrument Sans', system-ui, sans-serif;
 
   --radius-md: 10px;
   --radius-lg: 18px;
@@ -41,7 +41,8 @@ body {
 img { max-width: 100%; display: block; }
 a { color: var(--color-accent-300); text-decoration: none; }
 a:hover { color: var(--color-accent); }
-h1, h2, h3, h4 { font-weight: 500; margin: 0; letter-spacing: -0.02em; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.02em; }
+.logo { font-family: var(--font-display); }
 ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
 [hidden] { display: none !important; }
 
@@ -133,8 +134,8 @@ h1, h2, h3, h4 { font-weight: 500; margin: 0; letter-spacing: -0.02em; }
   display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: clamp(32px, 6vw, 96px); align-items: center; max-width: var(--max); width: 100%; margin: 0 auto;
 }
-.hero-title { font-size: clamp(44px, 7vw, 88px); line-height: 1; font-weight: 600; letter-spacing: -0.035em; }
-.hero-lead { font-size: clamp(19px, 2vw, 24px); line-height: 1.4; color: var(--color-neutral-300); margin: 22px 0 0; max-width: 30ch; font-weight: 300; text-wrap: pretty; }
+.hero-title { font-size: clamp(44px, 7vw, 88px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; }
+.hero-lead { font-size: clamp(19px, 2vw, 24px); line-height: 1.4; color: var(--color-neutral-300); margin: 22px 0 0; max-width: 30ch; font-weight: 400; text-wrap: pretty; }
 .hero-facts { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; color: var(--color-neutral-400); }
 .hero-facts li { display: flex; align-items: center; gap: 8px; }
 .hero-facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); }
@@ -269,7 +270,7 @@ h1, h2, h3, h4 { font-weight: 500; margin: 0; letter-spacing: -0.02em; }
 .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 @media (max-width: 700px) { .skills { grid-template-columns: minmax(0, 1fr); } }
 .skill-group { padding: 22px; border-radius: var(--radius-lg); background: var(--panel); backdrop-filter: blur(6px); box-shadow: 0 0 0 1px var(--color-neutral-800); }
-.group-label { font-size: 15px; color: var(--color-accent-300); font-weight: 500; margin-bottom: 14px; letter-spacing: 0; }
+.group-label { font-family: var(--font-body); font-size: 15px; color: var(--color-accent-300); font-weight: 500; margin-bottom: 14px; letter-spacing: 0; }
 .skill-chips { display: flex; flex-direction: column; }
 .skill {
   display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;
@@ -291,7 +292,7 @@ h1, h2, h3, h4 { font-weight: 500; margin: 0; letter-spacing: -0.02em; }
 .timeline-date { font-size: 14px; color: var(--color-accent-300); }
 .timeline-title { font-size: 18px; margin: 0 0 4px; letter-spacing: -0.01em; }
 .timeline-place { font-size: 14px; color: var(--color-neutral-400); margin: 0; }
-.edu-side h4 { font-size: 14px; color: var(--color-neutral-500); font-weight: 500; margin: 0 0 10px; letter-spacing: 0; }
+.edu-side h4 { font-family: var(--font-body); font-size: 14px; color: var(--color-neutral-500); font-weight: 500; margin: 0 0 10px; letter-spacing: 0; }
 .edu-side h4 + * { margin-bottom: 28px; }
 .cert-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
 .lang-value { font-size: 15px; color: var(--color-neutral-300); margin: 0; }
