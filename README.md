@@ -4,7 +4,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-deyvidjgv-181717?style=flat-square&logo=github)](https://github.com/deyvidjgv)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Deyvid--Godoy-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/deyvid-godoy-793923252/)
 [![Email](https://img.shields.io/badge/Email-deyvidjgv12%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:deyvidjgv12@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portafolio-dev__jgv-007ACC?style=flat-square&logo=visualstudiocode)](#)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B57%20320%20313%208714-25D366?style=flat-square&logo=whatsapp)](https://wa.me/573203138714)
+[![Portfolio](https://img.shields.io/badge/Portafolio-dev__jgv-007ACC?style=flat-square&logo=visualstudiocode)](https://deyvidjgv.github.io/Portafolio-Devjgv/)
 
 ---
 
@@ -12,7 +13,7 @@
 
 Estudiante de **Desarrollo de Software** y apasionado del **Diseño Web** radicado en Cúcuta, Colombia. Mi enfoque está centrado en profundizar en el ecosistema web moderno para construir soluciones digitales de alta velocidad, experiencias de usuario fluidas (UI/UX) y arquitecturas escalables.
 
-Tengo experiencia práctica creando y desplegando sistemas POS en tiempo real, aplicaciones web progresivas (PWA) e interfaces interactivas para el sector comercial y gastronómico. Me caracterizo por ser una persona proactiva, investigadora, sociable y con una fuerte vocación de **liderazgo democrático** y trabajo en equipo.
+Creo **páginas web, tiendas online y sistemas a medida** para negocios: tiendas con panel de administración y pedidos por WhatsApp, sistemas de caja e inventario en tiempo real y aplicaciones web progresivas (PWA). Soy el creador de **CúcutaCome**. Me caracterizo por ser una persona proactiva, investigadora, sociable y con una fuerte vocación de **liderazgo democrático** y trabajo en equipo.
 
 ---
 
@@ -36,33 +37,42 @@ Tengo experiencia práctica creando y desplegando sistemas POS en tiempo real, a
 
 ## 🌟 Proyectos Destacados
 
+### 🔴 [CúcutaCome](https://cucutacome.com) — Proyecto principal · Fundador
+Iniciativa para digitalizar el comercio de Cúcuta conectando restaurantes, negocios y clientes: sistema de comandas propio y panel de domicilios con tienda online. Lidero un equipo de 3 desarrolladores.
+- **Stack:** `JavaScript`, `Firebase`, `Firebase Hosting`.
+
+### 🧢 [Krow'Limited — Tienda de gorras](https://krowlimited.web.app) (Publicada)
+Tienda de gorras de colección con carrusel animado, catálogo por categorías, favoritos y pedidos que se cierran por WhatsApp, con panel de administración para precios, stock y nombre de la tienda.
+- **Stack:** `JavaScript`, `Vite`, `Firebase`.
+
+### 👗 [Nath Store — Tienda de moda](https://nathstore.web.app) (Publicada)
+Tienda de bodys, tops y faldas para una marca de Cúcuta. La dueña sube prendas, cambia precios y programa ofertas con fechas desde su panel; la compra termina en WhatsApp con el pedido listo.
+- **Stack:** `JavaScript`, `Firebase`, `WhatsApp`.
+
+### 🍔 [Negris Food — POS y pedidos a medida](https://negrs-food.web.app/pedir/) (En producción)
+Sistema hecho a la medida del restaurante: caja, inventario de insumos con recetas y merma, reportes, tienda de pedidos en línea e impresión automática de comandas en impresora térmica.
+- **Stack:** `JavaScript`, `Firebase Realtime DB`, `PWA`, `ESC/POS`.
+
 ### 🟢 [CrediDev — Sistema de Cobranza Diaria PWA](https://credidev.netlify.app/login)
 Aplicación Web Progresiva (PWA) de gestión financiera y cobro diario en campo.
 - **Funcionalidades:** Control de rutas de cobro con GPS, gestión de clientes y créditos, registro de pagos y recargos, arqueo de caja diario (ingresos/egresos), generación de reportes en PDF y sincronización offline en tiempo real.
 - **Stack:** `React 18`, `Vite`, `Tailwind CSS`, `Firebase Firestore`, `PWA`, `GPS`.
 
-### 🍔 Rodizio Cúcuta — Sistema POS PWA en Tiempo Real (En Producción)
-Plataforma web PWA para la operación integral del restaurante Rodizio Cúcuta.
-- **Funcionalidades:** Login unificado multi-rol, toma de comandas táctil para meseros, panel Kanban de cocina con alertas sonoras en vivo, facturación/caja con reportes a Excel y auto-pedidos mediante código QR desde el móvil del cliente.
-- **Stack:** `JavaScript (ES Modules)`, `Firebase Realtime DB (SSE)`, `PWA Service Workers`, `Firebase Hosting`.
+### 🍟 [Maxi Wou Wou](https://maxi-wouwou.netlify.app/login.html)
+Los clientes hacen pedidos desde una página web y quedan registrados directamente en el sistema del negocio.
+- **Stack:** `JavaScript`, `Firebase`, `Netlify`.
 
-### 🍕 2x1 Pizza Cúcuta — Sistema POS PWA (En Producción)
-Sistema POS para pizzería con gestión por mesas, domicilios y para llevar.
-- **Funcionalidades:** Tablero de cocina por líneas y estaciones (barra/cocina), arqueo de caja con pagos divididos y mixtos, dashboard de ventas y pedidos por código QR.
-- **Stack:** `JavaScript`, `Firebase SSE`, `PWA`, `Exportación a Excel`.
-
-### 🍔 Maxi Wou Wou & 🍲 Domingos donde Marta
-Sistemas de ventas y gestión de pedidos para negocios gastronómicos con registro directo de operaciones.
-- **Stack:** `HTML5`, `CSS3`, `JavaScript`, `Netlify`, `Firebase`.
+### 🏭 [Sistema ACME](https://acme-deyvid.netlify.app/) · 📈 [Renta Fija CO](https://rentafija.netlify.app/)
+Sistema de producción con Web Components propios, y simulador de inversión en renta fija para Colombia (CDT, TES y comparador).
 
 ### 🌌 Portafolio Interactivo (dev_jgv)
-Este sitio de portafolio web interactivo construido sobre un motor de partículas escrito a mano en Canvas sin frameworks.
+Este sitio: cuatro ambientes que cambian con el scroll sobre un motor de partículas escrito a mano en Canvas, sin frameworks.
 
 ---
 
 ## 🎓 Formación & Certificaciones
 
-- 🎓 **Técnico Laboral en Desarrollo de Software** — Campuslands · Cúcuta (*Feb 2025 – Actualidad*)
+- 🎓 **Técnico Laboral en Desarrollo de Software** — Campuslands · Cúcuta (*Feb 2026 – Actualidad*)
 - 📊 **Análisis de Datos** — Talento Tech · Cúcuta (*Nov – Dic 2024*)
 - 📜 **Bachiller** — Colegio INEM José Eusebio Caro (*2020*)
 
@@ -83,6 +93,7 @@ Este sitio de portafolio web interactivo construido sobre un motor de partícula
 
 - **Email:** [deyvidjgv12@gmail.com](mailto:deyvidjgv12@gmail.com)
 - **LinkedIn:** [linkedin.com/in/deyvid-godoy](https://www.linkedin.com/in/deyvid-godoy-793923252/)
+- **WhatsApp:** [+57 320 313 8714](https://wa.me/573203138714)
 - **GitHub:** [@deyvidjgv](https://github.com/deyvidjgv)
 
 ---
